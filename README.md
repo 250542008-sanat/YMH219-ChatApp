@@ -1,4 +1,5 @@
 # YMH219-ChatApp
+
 ## Kullanılan Teknolojiler
 - C# / .NET Windows Forms
 - Kısa Açıklama: C# Windows Forms ve `System.Net.Sockets` (`TcpListener` / `TcpClient`) kullanılarak geliştirilmiş, yerel ağ üzerinde sunucu ve istemci modlarıyla anlık mesajlaşma sağlayan masaüstü sohbet uygulaması.
