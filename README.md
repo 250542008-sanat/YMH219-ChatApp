@@ -1,4 +1,4 @@
-# NTP-ChatApp
+# YMH219-ChatApp
 ## Kullanılan Teknolojiler
 - C# / .NET Windows Forms
 ## Kurulum ve Çalıştırma Adımları
