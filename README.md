@@ -16,7 +16,7 @@
 * **Asenkron Anlık İletişim:** `NetworkStream` ve `async/await` yapısıyla arayüzü dondurmadan arka planda sürekli mesaj dinleme ve gönderme.
 * **Kolay Yerel Test:** `+ Pencere` butonu ile `127.0.0.1` (localhost) üzerinde anında ikinci sohbet penceresini açabilme.
 * **Zaman Damgası ve Durum Bildirimi:** Mesajları saat ve kullanıcı adıyla listeleme, bağlantı durumunu renkli durum etiketiyle anlık takip etme.
-## Uygulamanın Temel Özellikleri
+
 
 ## Ekran Görüntüleri
 <img width="1345" height="748" alt="Ekran Resmi 2026-11-19 22 15 34" src="https://github.com/user-attachments/assets/9f61e84d-22e4-4cc1-8ecd-171c7fd64c9c" />
