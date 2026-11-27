@@ -5,7 +5,7 @@
 
 
 1. Bu depoyu yerel bilgisayarınıza klonlayın:
-   `git clone https://github.com/250542008-sanat/NTP-ChatApp.git`
+   `git clone https://github.com/250542008-sanat/YMH219-ChatApp.git`
 2. Proje klasörüne girin ve `NTP-ChatApp.csproj` dosyasını Visual Studio ile açın.
 3. Üst menüden "Başlat" (Start) butonuna basarak veya `F5` tuşu ile uygulamayı derleyip çalıştırın.
 4. İlk pencerede boş bir port (ör. `5555`) girip **Sunucuyu Başlat (Server)** butonuna basın. Ardından **+ Pencere** ile ikinci pencereyi açıp aynı porttan **Sunucuya Bağlan (Client)** diyerek mesajlaşmayı test edin.
