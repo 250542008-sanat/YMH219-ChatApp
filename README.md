@@ -2,6 +2,7 @@
 ## Kullanılan Teknolojiler
 - C# / .NET Windows Forms
 - Kısa Açıklama: C# Windows Forms ve `System.Net.Sockets` (`TcpListener` / `TcpClient`) kullanılarak geliştirilmiş, yerel ağ üzerinde sunucu ve istemci modlarıyla anlık mesajlaşma sağlayan masaüstü sohbet uygulaması.
+
 ## Kurulum ve Çalıştırma Adımları
 
 
@@ -18,11 +19,7 @@
 * **Kolay Yerel Test:** `+ Pencere` butonu ile `127.0.0.1` (localhost) üzerinde anında ikinci sohbet penceresini açabilme.
 * **Zaman Damgası ve Durum Bildirimi:** Mesajları saat ve kullanıcı adıyla listeleme, bağlantı durumunu renkli durum etiketiyle anlık takip etme.
 
-## Bilinen Sınırlamalar / Geliştirme Notları
-
-- Varsayılan olarak yerel ağ (`127.0.0.1`) üzerinden tek bir istemci-sunucu bağlantısı ile çalışır; mesajlar şifrelenmez ve veritabanına kaydedilmez.
-- Farklı bilgisayarlar arası bağlantıda Windows Güvenlik Duvarı üzerinden ilgili portun açık olması gerekir.
-```[cite: 42, 44]
+#
 
 ## Ekran Görüntüleri
 <img width="1345" height="748" alt="Ekran Resmi 2026-11-19 22 15 34" src="https://github.com/user-attachments/assets/9f61e84d-22e4-4cc1-8ecd-171c7fd64c9c" />
